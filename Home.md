@@ -4,11 +4,24 @@ An open-source blogging and portfolio engine that anyone can use to own their st
 
 ## Introduction
 
-The [portfolio web system](https://www.github.com/christian-westbrook/portfolio-web-system/) is an open-source solution that anyone can use to develop a personal online presence through blogging and portfolio building.  
+[Anansi](https://www.github.com/christian-westbrook/portfolio-web-system/) is a web system designed to help creative professionals not only tell their stories, but own them.
 
-The current release provides a simple blog engine that can quickly be configured, loaded with content, and deployed. Blog posts are written in a predefined XML and Markdown format.  
+By providing a solution for owning your platform, this project helps you to also own your content and your audience. Download the Anansi platform, quickly configure it to meet your needs, create inspiring content, and deploy.
 
-Future releases will include support for interactions, an integrated project portfolio, and continued enhancements to the blog authoring process.  
+## Features
+
+### Implemented
+- PHP blog engine
+- XML blog format
+- Partial parsing of Markdown in blog content
+- Configurable headers
+
+### Planned
+- Portfolio engine
+- Blog post pages
+- Blog post interactions
+- JavaScript front-end
+- Complete parsing of Markdown in blog content
 
 ## Getting Started
 

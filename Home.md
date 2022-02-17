@@ -1,3 +1,5 @@
+# Anansi🕷️
+
 An open-source blogging and portfolio engine that anyone can use to own their story.
 
 ## Table of Contents

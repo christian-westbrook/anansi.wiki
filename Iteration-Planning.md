@@ -1,29 +1,29 @@
 # Iteration Planning
 This page documents the planning process performed at the start of each iteration.
 
-## Iteration 2 Planning - Blog Permalinks
+# Iteration 2 Planning - Blog Permalinks
 
-### Objective
+## Objective
 
 The goal of this project is to improve Anansi's blog engine by providing permalinks to individual blog post pages. 
 
-### Requirements
+## Requirements
 
-### Design
+## Design
 
-### Plan
+## Plan
 
-## Iteration 1 Planning - MVP
+# Iteration 1 Planning - MVP
 
-### Objective
+## Objective
 
 The goal of this iteration is to develop an MVP of the portfolio web system. The MVP system will provide a minimal set of features required for the repository author to begin creating blog posts.
 
-### Requirements
+## Requirements
 
-### Design
+## Design
 
-### Plan
+## Plan
 
 - Landing page
 - Blog posts

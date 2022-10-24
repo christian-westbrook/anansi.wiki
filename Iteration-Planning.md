@@ -1,5 +1,5 @@
 # Iteration Planning
-This page documents the planning process performed at the start of each iteration.
+This page documents the planning process performed during each iteration.
 
 ## Iterations
 [Iteration 2 - Blog Permalinks](#iteration-2-planning---blog-permalinks)  

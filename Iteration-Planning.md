@@ -1,6 +1,10 @@
 # Iteration Planning
 This page documents the planning process performed at the start of each iteration.
 
+## Iterations
+[Iteration 2](#iteration-2-planning---blog-permalinks)  
+[Iteration 1](#iteration-1-planning---mvp)  
+
 # Iteration 2 Planning - Blog Permalinks
 
 ## Objective

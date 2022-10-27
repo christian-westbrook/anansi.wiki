@@ -12,10 +12,14 @@ This page documents the planning process performed during each iteration.
 The goal of this project is to improve Anansi's blog engine by providing permalinks to individual blog post pages. 
 
 ## Requirements
+- Method for generating a permanent ID for every blog post
+- Each blog post can be accessed via a permalink
 
 ## Design
 
 ## Plan
+
+## Review
 
 # Iteration 1 Planning - MVP
 
@@ -39,3 +43,5 @@ The goal of this iteration is to develop an MVP of the portfolio web system. The
 - Basic project README
 - Basic project Wiki
 - System name
+
+## Review

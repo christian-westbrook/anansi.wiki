@@ -32,6 +32,8 @@ The goal of this iteration is to develop an MVP of the portfolio web system. The
 
 ## Design
 
+[Data Flow Diagram.pdf](https://github.com/christian-westbrook/anansi/files/9895137/Data.Flow.Diagram.pdf)
+
 ## Plan
 
 - Landing page

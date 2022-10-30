@@ -18,6 +18,7 @@ The goal of this project is to improve Anansi's blog engine by providing permali
 ## Design
 
 ## Plan
+- Create Data Flow Diagrams
 
 ## Review
 

@@ -29,6 +29,9 @@ The goal of this project is to improve Anansi's blog engine by providing permali
 The goal of this iteration is to develop an MVP of the portfolio web system. The MVP system will provide a minimal set of features required for the repository author to begin creating blog posts.
 
 ## Requirements
+- Definition of a blog post
+- Ability to render blog posts on a web page
+- Ability to customize the blog title
 
 ## Design
 

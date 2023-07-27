@@ -1,10 +1,10 @@
 # Anansi Software Development Life Cycle
-This project implements an iterative development model.
+This project implements an iterative development model inspired by Agile.
 
 ## Iteration Planning
 - Define requirements
 - Create user stories
-- Build iteration plan
+- Build an iteration plan
 
 ## Iteration Execution
 - Work against the iteration plan

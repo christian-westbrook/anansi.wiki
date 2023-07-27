@@ -1,14 +1,15 @@
 # Anansi Software Development Life Cycle
-This project implements an _[Iterative Model](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)_.
+This project implements an iterative development model.
 
 ## Iteration Planning
-- Requirements
-- Design
-- Generate user stories
+- Define requirements
+- Create user stories
 - Build iteration plan
 
 ## Iteration Execution
-- Execute against the plan
+- Work against the iteration plan
+- Design, develop, and test within each user story
+- Requirements, their expression as user stories, and the plan are subject to change
 
 ## Iteration Review
-- Evaluation
+- Build a demonstration for stakeholders

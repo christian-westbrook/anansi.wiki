@@ -35,7 +35,6 @@ Provide support for markdown unordered lists and make small, personalized improv
 ## Design
 
 ## Plan
-- Create Data Flow Diagrams
 
 ## Review
 

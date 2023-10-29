@@ -3,7 +3,7 @@ This page documents the planning process performed during each iteration.
 
 ## Iterations
 [Iteration 3 - Blog Permalinks](#iteration-3-planning---blog-permalinks)  
-[Iteration 2 - Unordered Lists & Slight Interface Refresh](#iteration-2---unordered-lists-&-slight-interface-refresh)  
+[Iteration 2 - Unordered Lists & Slight Interface Refresh](#iteration-2-planning---unordered-lists-and-slight-interface-refresh)  
 [Iteration 1 - MVP](#iteration-1-planning---mvp)  
 
 # Iteration 3 Planning - Blog Permalinks
@@ -22,7 +22,7 @@ The goal of this project is to improve Anansi's blog engine by providing permali
 
 ## Review
 
-# Iteration 2 Planning - Unordered Lists & Slight Interface Refresh
+# Iteration 2 Planning - Unordered Lists and Slight Interface Refresh
 
 ## Objective
 
